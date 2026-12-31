@@ -1,0 +1,94 @@
+:root { --ink:#10332f; --dim:#526967; --green:#087668; --line:#dae5e2; }
+header[data-testid="stHeader"] { background:transparent; height:0; }
+[data-testid="stMainBlockContainer"] { max-width:1270px; padding:1.65rem 2.5rem 2rem; }
+[data-testid="stVerticalBlockBorderWrapper"], [class*="st-key-card_"] {
+  background:white; border-color:var(--line)!important; border-radius:17px; }
+[class*="st-key-card_"] { padding:21px 24px; border:1px solid var(--line); }
+[data-baseweb="tab-list"] { gap:30px; }
+[data-baseweb="tab"] p { font-size:15px; font-weight:600; }
+[data-baseweb="tab-panel"] { padding-top:1.1rem; }
+[data-testid="stSelectbox"] [data-baseweb="select"]>div { background:#fff; border-color:var(--line); }
+.banner { position:relative; display:flex; justify-content:space-between; overflow:hidden;
+  border-radius:20px; background:linear-gradient(110deg,#0d302f,#0b4743); color:#fff;
+  padding:25px 32px 28px; }
+.brand { display:flex; align-items:center; gap:10px; font-size:21px; font-weight:700; letter-spacing:-.6px; }
+.brand small { font-size:10px; font-weight:600; letter-spacing:1.8px; text-transform:uppercase;
+  border-left:1px solid #46716b; padding:2px 0 2px 14px; margin-left:5px; color:#b9dad5; }
+.banner h1 { margin:0; color:white; padding:19px 0 4px; font-size:clamp(1.75rem,3vw,2.62rem);
+  line-height:1.15; letter-spacing:-1.1px; font-weight:600; }
+.sub { font-size:14px; line-height:1.5; color:#bbdcd6; }
+.drawing { position:absolute; height:100%; top:0; right:1%; width:39%; }
+.row-title { font-size:22px; line-height:1.25; font-weight:650; color:var(--ink); letter-spacing:-.6px; }
+.small { font-size:13px; line-height:1.55; color:var(--dim); margin-top:5px; }
+.kpi-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+.kpi { background:white; padding:18px 21px; border-radius:15px; border:1px solid var(--line); }
+.kpi strong { font-size:clamp(25px,2.6vw,36px); font-weight:620; letter-spacing:-1.2px;
+  line-height:1.25; display:block; margin:7px 0 3px; color:var(--ink); }
+.kpi:first-child { background:#dbf4e9; border-color:#c3e5d7; }
+.kpi:first-child strong { color:#005b50; }
+.kpi-label { font-size:13px; font-weight:600; color:#32504c; }
+.rail { display:flex; height:17px; border-radius:5px; overflow:hidden; gap:2px; margin:7px 0 14px; }
+.legend { display:flex; align-items:center; padding:10px 0; gap:9px;
+  border-bottom:1px solid #edf0ef; font-size:14px; color:var(--ink); }
+.dot { width:10px; height:10px; display:inline-block; border-radius:3px; flex-shrink:0; }
+.num { font-variant-numeric:tabular-nums; margin-left:auto; font-weight:600; }
+.pct { text-align:right; min-width:53px; font-variant-numeric:tabular-nums; color:var(--dim); }
+.note { border-left:3px solid #168472; background:#e6f1ef; color:#234c48;
+  font-size:14px; line-height:1.6; border-radius:0 10px 10px 0; padding:14px 19px; }
+.pred { font-size:22px; font-weight:650; margin-top:4px; }
+.source { border-top:1px solid #dae2df; padding-top:17px; font-size:13px; color:var(--dim); }
+.source a { color:#08685d; }
+@media(max-width:880px) {
+  [data-testid="stMainBlockContainer"] { padding:1.3rem 1.2rem 2rem; }
+  .drawing { right:-5%; width:36%; }
+  .kpi-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  [class*="st-key-card_"] { padding:17px; }
+  .banner { padding:21px; }
+}
+@media(max-width:700px) {
+  [data-testid="stMainBlockContainer"] { padding:1rem .8rem 2rem; }
+  .drawing,.brand small { display:none; }
+  .kpi { padding:14px; }
+  .small, .kpi-label { font-size:12px; }
+  .banner h1 { padding-top:13px; }
+  [data-baseweb="tab-list"] { gap:18px; }
+  [data-baseweb="tab"] p { font-size:14px; }
+}
+
+.symbol { height:26px; width:26px; }
+.banner img.drawing { object-fit:contain; }
+
+.keys {display:flex; flex-wrap:wrap; gap:8px 15px; color:#435e59; font-size:13px; padding:3px 0 8px}
+.keys span {display:flex;align-items:center;gap:5px}
+.floorrow {display:grid;grid-template-columns:65px 1fr 89px;align-items:center;gap:7px; font-size:14px; padding:10px 0; font-variant-numeric:tabular-nums;}
+.floorrow span:last-child {text-align:right}
+.floortrack {display:flex; height:15px; overflow:hidden; border-radius:4px;}
+.banner {padding:18px 28px 21px}
+.banner h1 {padding:9px 0 4px;font-size:clamp(1.75rem,3vw,2.32rem)}
+.banner .drawing {width:34%}
+.kpi {padding:14px 18px}
+.num {overflow-wrap:anywhere;}
+.kpi strong {overflow-wrap:anywhere;}
+@media(max-width:700px){.banner{padding:18px}.floorrow{grid-template-columns:52px 1fr 76px;font-size:13px}}
+.eyebrow { font-size:11px; font-weight:650; text-transform:uppercase; letter-spacing:1.3px; color:#087668; margin:5px 0 4px;}
+.decision {color:var(--ink);font-size:clamp(26px,3.1vw,38px);letter-spacing:-1px;font-weight:680;line-height:1.17;}
+.reason {color:#455d5a;font-size:15px;line-height:1.5;margin:5px 0 6px;}
+.topbar {display:flex;align-items:center;gap:13px;color:#d3f0df;padding:15px 22px;background:#0c3d39;border-radius:12px;}
+.topbar .brand {color:#fff;font-size:22px;letter-spacing:-.5px}
+.topbar .divider {height:24px;width:1px;background:#527c75;}
+.topbar .tag {font-size:12px;margin-left:auto;color:#beed9d;font-weight:550}
+.dayrow {display:grid;grid-template-columns:58px 1fr 50px;align-items:center;gap:8px;margin:0 0 17px;font-size:14px;font-variant-numeric:tabular-nums}
+.daybox {padding:6px 0 0;}
+.dayrow b{text-align:right;}
+.track {background:#edf2ef;border-radius:3px;height:20px;display:flex;position:relative;}
+.actual {background:#077c6d;}
+.more {background:#E0A549;}
+.cap {position:absolute;top:-3px;bottom:-3px;border-left:2px solid #193f3a;}
+.mark {width:2px;height:13px;display:inline-block;background:#193f3a;}
+.comp {display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:5px;padding:8px 0;font-size:14px;text-align:right;border-bottom:1px solid #e8eeed;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;}
+.comp span:first-child {text-align:left;}
+.comp b {color:#067365;}
+.labels {color:var(--dim);font-size:12px;}
+.kpi strong {font-size:clamp(23px,2.1vw,32px);}
+@media(max-width:920px){.topbar .tag{display:none}.comp {font-size:13px;}}
+@media(max-width:540px){.topbar{padding:10px 13px}.topbar .brand{font-size:19px}.topbar{font-size:14px}.kpi {padding:13px 12px;}}
